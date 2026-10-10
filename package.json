@@ -1,8 +1,7 @@
 {
   "scripts": {
-  "start": "node src/index.js"
-},
-
+    "start": "node init && node src/index.js"
+  },
   "dependencies": {
     "@types/node": "^22.5.2",
     "@types/node-fetch": "^2.6.11",
